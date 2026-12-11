@@ -8,7 +8,7 @@
     "scheme": "breakroom",
     "userInterfaceStyle": "automatic",
     "backgroundColor": "#172325",
-    "primaryColor": "#2C8B83",
+    "primaryColor": "#167D7F",
     "ios": {
       "icon": "./assets/expo.icon"
     },
@@ -18,15 +18,15 @@
       "softwareKeyboardLayoutMode": "resize",
       "versionCode": 1,
       "adaptiveIcon": {
-        "backgroundColor": "#2B393B",
+        "backgroundColor": "#26383A",
         "foregroundImage": "./assets/images/breakroom-playstore-icon.png"
       },
       "predictiveBackGestureEnabled": false
     },
     "web": {
       "output": "static",
-      "themeColor": "#2B393B",
-      "backgroundColor": "#F4F1EB",
+      "themeColor": "#26383A",
+      "backgroundColor": "#F8F5EF",
       "favicon": "./assets/images/favicon.png"
     },
     "plugins": [
@@ -40,7 +40,7 @@
       [
         "expo-splash-screen",
         {
-          "backgroundColor": "#2B393B",
+          "backgroundColor": "#26383A",
           "image": "./assets/images/splash-icon.png",
           "imageWidth": 76
         }
@@ -58,7 +58,7 @@
       [
         "expo-notifications",
         {
-          "color": "#D45D45",
+          "color": "#E8937A",
           "defaultChannel": "breakroom-alerts-v3",
           "sounds": [
             "./assets/sounds/paper_plane_landing.wav"

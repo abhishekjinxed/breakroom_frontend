@@ -6,10 +6,10 @@ const THEME_PREFERENCE_KEY = "breakroom_theme_preference";
 export type ThemePreference = "system" | "light" | "dark";
 
 const lightColors = {
-  canvas: "#F4F1EB", surface: "#FFFDFC", surfaceSoft: "#ECE7DE", navy: "#26363A", navyMuted: "#657276", teal: "#2C8B83", tealSoft: "#DCEFEA", mint: "#C89155", green: "#4E8A70", greenSoft: "#DDEEE4", violet: "#8C6378", violetSoft: "#F0E5EA", amber: "#B87836", amberSoft: "#F7E7CB", text: "#263035", muted: "#697477", border: "#DDD5C9", danger: "#B84942",
+  canvas: "#F8F5EF", surface: "#FFFFFF", surfaceSoft: "#F1EDE5", navy: "#26383A", navyMuted: "#657276", teal: "#167D7F", tealSoft: "#DDEFEA", mint: "#E5B85C", green: "#4E8A70", greenSoft: "#DDEEE4", violet: "#A95D4D", violetSoft: "#FBE7E0", amber: "#B87836", amberSoft: "#F7E7CB", text: "#26383A", muted: "#697477", border: "#E4DCD0", danger: "#B84942",
   onAccent: "#FFFFFF",
-  hero: "#2B393B",
-  heroAccent: "#A97950",
+  hero: "#26383A",
+  heroAccent: "#E8937A",
 };
 
 const darkColors = {
